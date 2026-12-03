@@ -55,4 +55,10 @@ A beginner-friendly Hospital Management System developed using Java and Object-O
 
 Created as a beginner Java project to practice OOP concepts.
 
+## Developed By
+This project was developed by:
+
+Noor Hussain — Roll No: 2K26/CSM/89
+Nazil Lohana — Roll No: 2K26/CSM/88
+
 **Developed using Java.**
